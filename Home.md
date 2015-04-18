@@ -1,1 +1,1 @@
-# Welcome to the LunchAndLearn!
+# Welcome to Lunch-And-Learn!
